@@ -14,5 +14,6 @@ public class App {
         int result = add(num1, num2);
 
         System.out.println("Addition Result: " + result);
+        System.out.println("Hello, World!");
     }
 }
